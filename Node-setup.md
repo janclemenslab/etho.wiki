@@ -1,4 +1,3 @@
-# Initial setup
 - download raspbian lite image and burn onto sd card
 - make user ncb, 
     `sudo adduser ncb`
