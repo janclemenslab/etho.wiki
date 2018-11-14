@@ -1,4 +1,3 @@
-# Global configuration
 Global config via import `from ethomaster import config` using python's [config parser](https://docs.python.org/3/library/configparser.html). This expects a `ethoconfig.ini` file in the home directory.
 
 Files are in `ini` format - sections via `[...]`, entries as `key: value` pairs. All values are strings except `[...]` (and `(...)`) - list (and tuples) of strings (CHECK) (TODO: Switch these over to yaml). After parsing, content can be accessed as in a dictionary: `value = config[SECTION][KEY]`.
