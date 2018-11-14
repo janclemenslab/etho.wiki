@@ -30,4 +30,25 @@ The first row is a header that contain the following column names:
 - Comma-delimited lists of entries in the table `[stim1, stim2]` (`[...]` not required but should add for readability, whitespace surrounding stimulus names is stripped).
 - Duration given by that of the longest stimulus across channels. Shorter stimuli will be filled with zeros to match duration of longest stimulus in the channel set.
 - `[,stim2]` defines stimulation in which the first output channels is filled with zeros.
-- Remaining columns will be duplicated to at least have same number of elements as stimulus channels. Rows #5 will  be converted implicitely to row #6 - note that this can be problematic if stimuli required different attenuations (e.g. if stimuli on different channels have different frequencies) since the `frequency` field will also be duplicated.
+- Remaining columns will be duplicated to at least have same number of elements as stimulus channels. Rows #5 will  be converted implicitly to row #6 - note that this can be problematic if stimuli required different attenuations (e.g. if stimuli on different channels have different frequencies) since the `frequency` field will also be duplicated.
+
+
+# Parsing
+Load the playlist like so:
+```python
+from ethomaster.utils.sound import parse_table, normalize_table
+# returns a raw pandas dataframe
+raw_table = pd.read_table(playlistfilename, dtype=None, delimiter='\t')
+# casts all cells in the table to lists of the correct type and
+parsed_table = parse_table(raw_table, dtypes=[str, float, float, float, float, float, str])
+# normalizes all cells in a row to have the same number of entries as there are stimuli
+playlist = normalize_table(parsed_table)
+```
+Or simply `playlist = parse_table(playlistfilename)`.
+
+Sounds can be generated from the playlist via:
+```python
+from ethomaster.utils.sound import load_sounds
+sounds = load_sounds(playlist, fs=1000, attenuation=None, stimfolder='~/stimuli'):
+```
+This will return a list of multidimensional numpy arrays, one item per row in the playlist file.
