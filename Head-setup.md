@@ -1,0 +1,10 @@
+- install miniconda
+- make sure you run python 3.6 (check with `python --version`) - if not: `conda install python=3.6 -y`
+- install conda packages: `conda install cython numpy scipy h5py wxpython opencv pandas pyzmq gevent future pillow msgpack-python pyyaml ipython pyserial -y` (opencv is not required I think)
+- pygame for sound: `pip install pygame --no-deps`
+- zerorpc deps: `pip install msgpack-numpy --no-deps`
+- attrdict deps: `conda install deepdish -c conda-forge -y`
+- install custom repos:
+  - attrdict: `pip install git+https://github.com/postpop/attrdict --no-deps` 
+  - zerorpc fork: `pip install git+https://github.com/postpop/zerorpc-python --no-deps` 
+  - ethodrome: `pip install git+https://github.com/janclemenslab/ethodrome --no-deps` 
