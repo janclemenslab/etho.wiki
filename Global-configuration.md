@@ -1,6 +1,3 @@
-# Configuration
-Global, device-specific configuration and experiment specific configuration called "protocols".
-
 # Global configuration
 Global config via import `from ethomaster import config` using python's [config parser](https://docs.python.org/3/library/configparser.html). This expects a `ethoconfig.ini` file in the home directory.
 
@@ -25,21 +22,3 @@ name: 192.169.1.2  # IP of head
 fps: 30
 size: (1000, 1000)
 ```
-
-# Protocols
-ini (maximum compatibility) or yaml (preserves types, pyyaml) format. parse via:
-```python
-from ethomaster.utils.config import readconfig
-prot = readconfig(protocolfile)
-```
-
-Example:
-```yaml
-NODE:
-   maxduration: 41 # parsed as integer
-   value: 4.1  # parsed as float
-   mirrorsounds: True  # parsed as bool (as is on/off, true/false)
-   species: ['mel', 'sim', 'mau']  # parsed as list of strings
-   rrr: {'key': 'value'}  # parsed as dict
-```
-
