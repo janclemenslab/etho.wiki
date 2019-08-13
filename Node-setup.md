@@ -131,7 +131,7 @@ sudo pip install git+https://github.com/adafruit/Adafruit_Python_DHT
    ```
 - install ethoservices:
    ```shell
-   git clone https://github.com/janclemenslab/ethoservice
+   git clone https://github.com/janclemenslab/ethodrome
    cd ethoservice
    python setup.py install
    ```
