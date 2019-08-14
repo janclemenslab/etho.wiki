@@ -136,7 +136,7 @@ sudo pip install git+https://github.com/adafruit/Adafruit_Python_DHT
    python setup.py install
    ```
 - customize hostname and IP address of each node:
-    - use rpi-clone to clone to new sd card
+    - use rpi-clone to clone to new sd card (see [Cloning Nodes](https://github.com/janclemenslab/ethodrome/wiki/Cloning-Nodes))
     - mount 
     - naming convention: rpi+last number of IP, e.g. rpi4 has IP 192.168.1.4
     - change host name: `sudo nano /etc/hostname` and `sudo nano /etc/hosts` (line 127.0.0.1)
