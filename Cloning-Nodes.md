@@ -13,5 +13,9 @@ sudo ~/rpi-clone/rpi-clone sde -s rpi8
 # mount the SD card
 sudo mount /dev/sde2 /mnt
 
+# change IP
 sudo nano /mnt/etc/dhcpcd.conf
+
+# unmount
+sudo umount /mnt
 ```
