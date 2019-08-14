@@ -1,6 +1,6 @@
 * Clone the node by [`rpi-clone`](https://github.com/billw2/rpi-clone) into a SD card through USB card reader. 
 
-The '-s' flag adds host name to the clone. In the example below, the bootable SD card will have hostname `rpi8` in files `/etc/hosts` and `/etc/hostname`.
+The '-s' flag adds the host name to the clone. In the example below, the bootable SD card will have hostname `rpi8` in files `/etc/hosts` and `/etc/hostname`.
 
 ```shell
 sudo ~/rpi-clone/rpi-clone sde -s rpi8
