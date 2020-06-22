@@ -3,7 +3,7 @@
 - install conda packages: `conda install cython numpy scipy h5py wxpython opencv pandas pyzmq gevent future pillow msgpack-python pyyaml ipython pyserial pyqtgraph pip -y` (opencv is not required I think)
 - pygame for sound: `pip install pygame --no-deps`
 - zerorpc deps: `pip install msgpack-numpy --no-deps`
-- attrdict deps: `conda install deepdish -c conda-forge -y`
+- attrdict deps: `pip install flammkuchen`
 - defopt: `pip install defopt`
 - pydaqmx: `pip install pydaqmx`
 - install custom repos:
