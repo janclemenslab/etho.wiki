@@ -1,6 +1,6 @@
 - install miniconda
 - tested with python versions 3.6 or 3.7
-- install conda packages: `conda install cython numpy scipy h5py wxpython opencv pandas pyzmq gevent future pillow msgpack-python pyyaml ipython pyserial pyqtgraph pip -y` (opencv is not required I think)
+- install conda packages: `conda install cython numpy scipy h5py wxpython opencv pandas pyzmq gevent future pillow msgpack-python pyyaml ipython pyserial pyqtgraph pip git -y` (opencv is not required I think)
 - pygame for sound: `pip install pygame --no-deps`
 - zerorpc deps: `pip install msgpack-numpy --no-deps`
 - attrdict deps: `pip install flammkuchen`
