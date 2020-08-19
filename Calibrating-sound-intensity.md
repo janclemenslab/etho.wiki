@@ -22,15 +22,15 @@ Be sure that:
  - Under the Task tab, Desired Sample Rate is `10000`
 3. Start the playback software, select the rpi, select playlist `test_calibration.txt` and protocol `calibration`.
 4. Start playback, start recording on DAQexpress. Try not to miss the beginning of the stimulus.
-5. When the playlist is finished, stop the recording in DAQexpress and export the data as a csv file. The csv file name should **include the box name** (e.g. rpi7.csv). The file should be saved under ukme04>#Common>playback>calibration>**<date-of-recording>** folder
-6. Copy the **ethoconfig.yml** file from the recording PC (recording usually uses C:/Users/ncb/ethoconfig.yml) to ukme04>#Common>playback>calibration>**<date-of-recording>** folder and change its name according to the recording.
+5. When the playlist is finished, stop the recording in DAQexpress and export the data as a csv file. The csv file name should **include the box name** (e.g. rpi7.csv). The file should be saved under ukme04>#Common>playback>calibration>**[date-of-recording]** folder
+6. Copy the **ethoconfig.yml** file from the recording PC (recording usually uses C:/Users/ncb/ethoconfig.yml) to ukme04>#Common>playback>calibration>**[date-of-recording]** folder and change its name according to the recording.
 
 ## Analyze the results
 1. Open `playback_calibration.ipynb` and give inputs for `recording_name`, `config_file_name`. 
 2. The stimulus on/offsets are defined manually by cutting the silent part of the recording by `cut` value and specifying the time point `s0` that coincides with the first stimulus onset
 3. Run the whole file to calculate the new attenuation values printed at the end of the notebook.
 
- - *Graphs are saved under ukme04>#Common>playback>calibration>**<date-of-recording>**>figs folder.*
+ - *Graphs are saved under ukme04>#Common>playback>calibration>**[date-of-recording]**>figs folder.*
  - *It is good practice to re-run the calibration for testing that everything is correctly calibrated.*
 
 **Example file hierarchy/naming**
