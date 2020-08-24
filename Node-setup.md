@@ -148,6 +148,12 @@ sudo pip install git+https://github.com/adafruit/Adafruit_Python_DHT
     - mount 
     - naming convention: rpi+last number of IP, e.g. rpi4 has IP 192.168.1.4
     - change host name: `sudo nano /etc/hostname` and `sudo nano /etc/hosts` (line 127.0.0.1)
-    - assign static IP in `sudo nano /etc/dhcpcd.conf`
+    - assign static IP in `sudo nano /etc/dhcpcd.conf`:
+```ini
+interface eth0
+static ip_address=192.168.1.4
+static routers=192.168.1.1
+static domain_name_servers=192.168.1.1
+```
     - unmount or reboot
     - on head: login via ssh and plink to store keys
