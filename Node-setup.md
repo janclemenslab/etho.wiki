@@ -1,5 +1,6 @@
 - download raspbian lite image and burn onto sd card
-- make user ncb, 
+- make user ncb:
+    - log in as default user (`pi`)
     `sudo adduser ncb`
     - add NCB to all groups:
     ```shell
