@@ -140,8 +140,8 @@ sudo pip install git+https://github.com/adafruit/Adafruit_Python_DHT
 - install ethoservices:
    ```shell
    git clone https://github.com/janclemenslab/ethodrome
-   cd ethoservice
-   python setup.py install
+   cd ethodrome
+   pip3 install -e .
    ```
 - customize hostname and IP address of each node:
     - use rpi-clone to clone to new sd card (see [Cloning Nodes](https://github.com/janclemenslab/ethodrome/wiki/Cloning-Nodes))
