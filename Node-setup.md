@@ -27,12 +27,12 @@ directory mask = 0775
     + reboot
 - update firmware: `sudo rpi-update`, reboot
 - git clone and install dotfiles <- cleaned up path/files
-- install [berryconda](https://github.com/jjhelmus/berryconda):
+- install [miniconda](https://github.com/jjhelmus/berryconda):
 ```shell
-wget https://github.com/jjhelmus/berryconda/releases/download/v2.0.0/Berryconda3-2.0.0-Linux-armv7l.sh
-chmod +x ./Berryconda3-2.0.0-Linux-armv7l.sh
-./Berryconda3-2.0.0-Linux-armv7l.sh
-rm ./Berryconda3-2.0.0-Linux-armv7l.sh
+wget http://repo.continuum.io/miniconda/Miniconda3-latest-Linux-armv7l.sh
+bash Miniconda3-latest-Linux-armv7l.sh
+rm Miniconda3-latest-Linux-armv7l.sh
+
 ```
    + add `berryconda3/bin` directory to path
 
