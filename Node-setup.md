@@ -1,7 +1,7 @@
 - download raspbian lite image and burn onto sd card
 - make user ncb:
     - log in as default user (`pi`)
-    `sudo adduser ncb`
+    - `sudo adduser ncb`
     - add NCB to all groups:
     ```shell
     for GROUP in adm dialout cdrom sudo audio video plugdev games users netdev input spi i2c gpio; do sudo adduser ncb $GROUP; done
