@@ -119,7 +119,7 @@ sudo pip install git+https://github.com/adafruit/Adafruit_Python_DHT
 
 - enable [hifiberry amp+](https://www.hifiberry.com/products/ampplus/) as per these [instructions](https://www.hifiberry.com/build/documentation/configuring-linux-3-18-x/):
    - remove onboard sound by commenting out the line `dtparam=audio=on` in `/boot/config.txt`
-   - enable hifiberry amp+ by adding the line `dtoverlay=hifiberry-amp` to `/boot/config.txt`
+   - enable hifiberry amp+ by adding the line `dtoverlay=hifiberry-amp` (amp+) or `dtoverlay=hifiberry-dacplus` (amp2) to `/boot/config.txt`
    - create `/etc/asound.conf` with the following content:
    ```
    pcm.!default {
