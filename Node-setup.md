@@ -9,6 +9,13 @@
 - samba, share home via samba:
    + install samba `sudo apt-get install samba samba-common-bin`
    + config `sudo nano /etc/samba/smb.conf`
+```ini
+[homes]
+browseable = yes
+read only = no
+create mask = 0775
+directory mask = 0775
+```
    + set samba password: `sudo smbpasswd -a ncb` 
 - `sudo apt update && sudo apt upgrade`
 -  `sudo apt install git` 
