@@ -10,16 +10,16 @@
 - samba, share home via samba:
    + install samba `sudo apt-get install samba samba-common-bin`
    + config `sudo nano /etc/samba/smb.conf`
-```ini
-[homes]
-browseable = yes
-read only = no
-create mask = 0777
-directory mask = 0777
-```
+   ```ini
+   [homes]
+   browseable = yes
+   read only = no
+   create mask = 0777
+   directory mask = 0777
+   ```
    + set samba password: `sudo smbpasswd -a ncb`
 - `sudo apt update && sudo apt upgrade`
--  `sudo apt install git`
+- `sudo apt install git`
 - `sudo raspi-config`
     + set time zone to berlin
     + interface options - enable: Camera, SSH, SPI, I2C, Serial, Remote GPIO
