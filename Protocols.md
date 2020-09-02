@@ -1,6 +1,6 @@
 For experiment-specific settings.
 
-ini (maximum compatibility, see [Global configuration]) or yaml (preserves types, pyyaml) format. parse via:
+[yaml](pyyaml.org) format. parse via:
 ```python
 from ethomaster.utils.config import readconfig
 prot = readconfig(protocolfile)
@@ -10,6 +10,7 @@ Example:
 ```yaml
 HEAD:
   python_exe: str
+
 NODE:
   maxduration: 41 # parsed as integer
   value: 4.1  # parsed as float
