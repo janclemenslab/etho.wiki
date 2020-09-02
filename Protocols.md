@@ -1,12 +1,7 @@
 For experiment-specific settings.
 
-[yaml](pyyaml.org) format. parse via:
-```python
-from ethomaster.utils.config import readconfig
-prot = readconfig(protocolfile)
-```
-
-Example:
+# Make
+[yaml](pyyaml.org) format. The following fields are supported: 
 ```yaml
 HEAD:
   python_exe: str
@@ -34,4 +29,10 @@ THU:
 THUA:
 
 
+```
+
+# Parse
+```python
+from ethomaster.utils.config import readconfig
+prot = readconfig(protocolfile)
 ```
