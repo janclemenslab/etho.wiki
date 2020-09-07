@@ -34,8 +34,6 @@ GCM:
     disp:  # plot frames using opencv
     disp_fast:  # plot frames using pyqtgraph (faster?)
 
-
-
 DAQ:
   clock_source: OnboardClock
   samplingrate: 5000 # Hz
@@ -49,22 +47,36 @@ DAQ:
     plot:  # plot traces using matplotlib OR
     plot_fast:  # plot traces using pyqtgraph (much faster!) (use either `plot` or plot_fast`, never both)
 
-OPT2:  # OPT is obsolete - delete OPT and rename OPT2 to OPT?
-  pin:
-
-THU:
-  pin:
-
 THUA:
+  pin ???
 
+CAM:  # pi camera
+  framerate: 30 # frames per second
+  framewidth: 1000 # pixels
+  frameheight: 1000 # pixels
+  shutterspeed: 10000 # ns=10ms
+  annotate_frame_num: False # print frame number in each frame
+  # unused but probably useful
+  exposuremode: 'fixedfps'
+  video_denoise: False
 
-SND:
+THU: # pi temperature and humidity sensor
+  pin: 17 # GPIO PIN for read out
+  interval: 20 # seconds, log temperature and humidity every 20 seconds
 
+OPT2:  # pi opto led control
+  pin: [25, 24]  # red and green led channel
+  playlist_channels: [2, 3]
 
-CAM:
+SND:  # pi sound playback via pygame
+  samplingrate: 44100  # Hz
+  shuffle: False  # block-randomize order of stimuli for playback
+  ledamp: 1300  # amplitude of the IR LED used for syncing audio and video
+  playlist_channels: [0, 1]
 
+REL:  # pi relay control (for backlight and illumination)
+  pin: 22
 
-REL:
 ```
 
 # Parse
