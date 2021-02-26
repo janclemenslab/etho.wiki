@@ -19,3 +19,5 @@ sudo nano /mnt/etc/dhcpcd.conf
 # unmount
 sudo umount /mnt
 ```
+
+__Note:__ To configure the speakers `/boot/config.txt` file should be changed according to the version of HiFiBerry. More on this [here](https://www.hifiberry.com/docs/software/configuring-linux-3-18-x/).
