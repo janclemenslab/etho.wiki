@@ -77,6 +77,16 @@ SND:  # pi sound playback via pygame
 REL:  # pi relay control (for backlight and illumination)
   pin: 22
 
+DLP:  # DLP projector
+  warpfile: 'Z:/#Data/flyball/projector/warpmesh_1140x912.data'
+  use_warping: False
+  callbacks:
+    savedlp_h5:  # save per-frame stimulus parameters to `_dlp.h5`
+  runners:
+    LED_blinker:
+      object: 'Rect'  # should be the classname: `psychopy.visuals.NAME`
+      led_frame: 360
+      led_duration: 180
 ```
 
 # Parse
