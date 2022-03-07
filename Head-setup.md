@@ -1,6 +1,6 @@
 - install miniconda
 - tested with python versions 3.6 or 3.7
-- install conda packages: `mamba create python=3.9 cython numpy scipy h5py wxpython opencv pandas pyzmq gevent future pillow msgpack-python pyyaml ipython pyserial pyqtgraph pip git defopt flammkuchen msgpack-numpy -c conda-forge -n etho -y`
+- install conda packages: `mamba create python=3.9 cython numpy scipy h5py wxpython opencv pandas pyzmq gevent future pillow msgpack-python pyyaml ipython pyserial pyqtgraph pyside2 pip git defopt flammkuchen msgpack-numpy -c conda-forge -n etho -y`
 - pydaqmx: `pip install pydaqmx pygame`
 - install custom repos:
   - zerorpc fork: `pip install git+https://github.com/postpop/zerorpc-python --no-deps` 
