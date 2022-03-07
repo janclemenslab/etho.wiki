@@ -5,3 +5,4 @@
 - install custom repos:
   - zerorpc fork: `pip install git+https://github.com/postpop/zerorpc-python --no-deps` 
   - ethodrome: `pip install git+https://github.com/janclemenslab/ethodrome --no-deps` 
+- control.bat: `C:/Users/ncb/.conda/envs/etho/python.exe -m ethomaster.gui.wxCtrl_ephys` (wxCtrl_ephys will be different)
