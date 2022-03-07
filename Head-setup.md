@@ -3,6 +3,5 @@
 - install conda packages: `mamba create cython numpy scipy h5py wxpython opencv pandas pyzmq gevent future pillow msgpack-python pyyaml ipython pyserial pyqtgraph pip git defopt flammkuchen msgpack-numpy pygame -c conda-forge -n etho -y`
 - pydaqmx: `pip install pydaqmx`
 - install custom repos:
-  - attrdict: `pip install git+https://github.com/postpop/attrdict --no-deps` 
   - zerorpc fork: `pip install git+https://github.com/postpop/zerorpc-python --no-deps` 
   - ethodrome: `pip install git+https://github.com/janclemenslab/ethodrome --no-deps` 
