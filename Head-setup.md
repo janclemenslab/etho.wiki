@@ -1,7 +1,15 @@
 - install miniconda
-- install conda packages: `mamba create python=3.9 cython numpy scipy h5py wxpython opencv pandas pyzmq gevent future pillow msgpack-python pyyaml ipython pyserial pyqtgraph pyside2 pip git defopt flammkuchen msgpack-numpy rich -c conda-forge -n etho -y`
-- on the rpi PC install `pandas=0.23` and `python=3.7` instead.
-- pydaqmx: `pip install pydaqmx pygame`
+- install conda packages: `mamba create python=3.9 cython numpy scipy h5py wxpython opencv pandas pyzmq gevent future pillow msgpack-python pyyaml ipython pyserial pyqtgraph pyside2 pip git defopt flammkuchen msgpack-numpy rich fabric -c conda-forge -n etho -y`
+- notes:
+   - on the rpi PC install `pandas=0.23` and `python=3.7` instead
+   - if you want to use the old flycapture SDK (needed for some older FLIR/PointGrey cameras), install `python=3.6` instead
+- service specific callbacks:
+   - NI daq mx: `pip install pydaqmx`
+   - rpi sound: `pip install pygame`
+   - saving videos using vidread: `pip install vidread[core]`
+   - ximea cameras: https://www.ximea.com/support/wiki/apis/python
+   - flycapture (old FLIR/PointGrey SDK) cameras: https://www.flir.com/products/flycapture-sdk/ (only works with python 3.6)
+   - spinnaker (new FLIR/PointGrey SDK) cameras: https://www.flir.eu/products/spinnaker-sdk/
 - install custom repos:
   - zerorpc fork: `pip install git+https://github.com/postpop/zerorpc-python --no-deps` 
   - ethodrome: `pip install git+https://github.com/janclemenslab/ethodrome --no-deps` 
